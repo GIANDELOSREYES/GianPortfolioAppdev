@@ -11,7 +11,7 @@
 body{
     background-color: #1f1f1f;
     min-height: 100vh;
-    cursor: url('assets/pointercursor.png'),pointer;
+    cursor: url(assets/pointercursor.png),pointer;
 
 }
 
