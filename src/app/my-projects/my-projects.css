@@ -1,0 +1,170 @@
+@font-face {
+    font-family: 'Onest';
+    src: url(Onest-VariableFont_wght.ttf);
+}
+
+@font-face {
+    font-family: 'VCR';
+    src: url(VCR_OSD_MONO_1.001.ttf);
+}
+
+body{
+    background-color: #1f1f1f;
+    min-height: 100vh;
+    cursor: url('/assets/pointercursor.png'),pointer;
+
+}
+
+h1{
+    font-family: 'Onest',Arial, Helvetica, sans-serif;
+    text-align: center;
+    color: #efec00;
+    font-weight: 800;
+
+}
+
+.sub{
+    font-family: 'Onest', Arial, Helvetica, sans-serif;
+    text-align: center;
+    color: white;
+    font-weight: 500;
+}
+
+hr{
+    color: #efec00;
+    width: 60%;
+    justify-self: center;
+}
+
+h3{
+    color: #1f1f1f;
+    font-family: 'Onest', Arial, Helvetica, sans-serif;
+    text-align: center;
+    font-weight: 800;
+}
+
+.gradingHeaders{
+    background-color: #efec00;
+    padding: 10px;
+    width: 30%;
+    display: flex;
+    justify-self: center;
+    justify-content: center;
+    border-radius: 20px;
+    margin-bottom: 2rem;
+}
+
+.card{
+    justify-self: center;
+    margin-bottom: 1.5rem;
+}
+
+.card-title{
+    font-family: 'Onest', Arial, Helvetica, sans-serif;
+    font-weight: 600;
+}
+
+.card-text{
+    font-family: 'Onest', Arial, Helvetica, sans-serif;
+    font-weight: 600;
+}
+
+.btn{
+    background-color: #efec00;
+    border: none;
+    color: #1f1f1f;
+    font-family: 'Onest', Arial, Helvetica, sans-serif;
+    font-weight: 600;
+    cursor: url('/assets/linkcursor.png'), pointer;
+}
+
+.btn:hover{
+    background-color: #c9c627;
+    color: whitesmoke;
+}
+
+#lastCol{
+    height: 50vh;
+    background-color: #efec00;
+    padding-top: 3%;
+    cursor: url('/assets/pointercursor.png'),pointer;
+
+}
+
+.footerLogo{
+    display: flex;
+    flex-direction: row;
+    justify-self: center;
+    align-items: center;
+    cursor: url('/assets/linkcursor.png'), pointer;
+}
+
+.blackLogo{
+    width: 7rem;
+    height: 7rem;
+    display: flex;
+    justify-self: center;
+}
+
+.logo{
+    font-family: 'VCR',Arial, Helvetica, sans-serif;
+    font-size: 3rem;
+    color: #1f1f1f;
+    text-decoration: none;
+    font-weight: 700;
+    display: flex;
+    justify-self: center;
+    cursor: url('/assets/linkcursor.png'), pointer;
+
+}
+
+.footerInfo{
+    font-family: 'VCR',Arial, Helvetica, sans-serif;
+    font-size: 2rem;
+    font-weight:800;
+    text-align: center;
+    color: #1f1f1f;
+}
+
+.footerHr{
+    height: 8px;
+    width: 40%;
+    background-color: #1f1f1f;
+    opacity: 100;
+    justify-self: center;
+}
+
+.copyright{
+    font-family: 'Onest',Arial, Helvetica, sans-serif;
+    color: #1f1f1f;
+    font-size: 2rem;
+    font-weight: 700;
+
+    text-align: center;
+}
+
+
+.card:hover{
+    transform: translateY(-3%);
+    transition: all 0.5s ease-in;
+}
+
+@media screen and (max-width: 900px){
+    .gradingHeaders{
+        width: 60%;
+    }
+}
+
+
+@media screen and (max-width: 540px) {
+    .footerInfo{
+        font-size: 1.5rem;
+    }
+
+    .copyright{
+        font-size: 1.3rem;
+    }
+
+    
+    
+}
